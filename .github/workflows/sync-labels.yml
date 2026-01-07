@@ -15,14 +15,8 @@ jobs:
     strategy:
       matrix:
         repo:
-          - SirNacou/.github
-          - SirNacou/SirNacou
           - SirNacou/weeate
           - SirNacou/refract
-          - SirNacou/kinetix
-          - SirNacou/oee-z
-          - SirNacou/iiot_system
-          - SirNacou/remeble
           # Add more repositories as needed
       fail-fast: false
     steps:
