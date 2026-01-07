@@ -1,0 +1,157 @@
+# GitHub Labels Configuration
+# This file defines the standard set of labels used across all repositories
+# Labels are automatically synced by the label-syncer workflow
+
+# ============================================
+# Category 1: Type Labels
+# ============================================
+- name: bug
+  color: 'd73a4a'
+  description: "Something isn't working"
+
+- name: feature
+  color: '0e8a16'
+  description: 'New feature request'
+
+- name: enhancement
+  color: '0075ca'
+  description: 'Improvement to existing feature'
+
+- name: documentation
+  color: '0075ca'
+  description: 'Documentation improvements'
+
+- name: refactor
+  color: '5319e7'
+  description: 'Code refactoring'
+
+- name: performance
+  color: 'fbca04'
+  description: 'Performance improvements'
+
+- name: security
+  color: 'b60205'
+  description: 'Security related issues'
+
+# ============================================
+# Category 2: Technology Labels
+# ============================================
+- name: csharp
+  color: '512bd4'
+  description: 'C#/.NET related'
+
+- name: go
+  color: '00ADD8'
+  description: 'Go language'
+
+- name: rust
+  color: 'f74c00'
+  description: 'Rust language'
+
+- name: typescript
+  color: '3178c6'
+  description: 'TypeScript/JavaScript'
+
+- name: frontend
+  color: 'ff69b4'
+  description: 'Frontend related'
+
+- name: backend
+  color: '2ea44f'
+  description: 'Backend related'
+
+- name: database
+  color: '8b4513'
+  description: 'Database related'
+
+- name: devops
+  color: '000080'
+  description: 'CI/CD, Docker, deployment'
+
+# ============================================
+# Category 3: Priority Labels
+# ============================================
+- name: 'priority: critical'
+  color: 'b60205'
+  description: 'Critical priority'
+
+- name: 'priority: high'
+  color: 'd93f0b'
+  description: 'High priority'
+
+- name: 'priority: medium'
+  color: 'fbca04'
+  description: 'Medium priority'
+
+- name: 'priority: low'
+  color: 'fef2c0'
+  description: 'Low priority'
+
+# ============================================
+# Category 4: Status Labels
+# ============================================
+- name: 'status: in-progress'
+  color: 'fbca04'
+  description: 'Work in progress'
+
+- name: 'status: blocked'
+  color: 'd73a4a'
+  description: 'Blocked by dependencies'
+
+- name: 'status: needs-review'
+  color: '9333ea'
+  description: 'Needs code review'
+
+- name: 'status: on-hold'
+  color: '6e7681'
+  description: 'On hold'
+
+- name: wontfix
+  color: 'ffffff'
+  description: "Won't be fixed/implemented"
+
+- name: duplicate
+  color: 'cfd3d7'
+  description: 'Duplicate issue'
+
+# ============================================
+# Category 5: Size/Scope Labels
+# ============================================
+- name: 'size: xs'
+  color: 'c2e0c6'
+  description: 'Extra small - minutes of work'
+
+- name: 'size: small'
+  color: '7057ff'
+  description: 'Small - hours of work'
+
+- name: 'size: medium'
+  color: '008672'
+  description: 'Medium - days of work'
+
+- name: 'size: large'
+  color: 'e99695'
+  description: 'Large - weeks of work'
+
+- name: 'size: xl'
+  color: 'b60205'
+  description: 'Extra large - months of work'
+
+# ============================================
+# Category 6: Help/Community Labels
+# ============================================
+- name: 'good first issue'
+  color: '7057ff'
+  description: 'Good for newcomers'
+
+- name: 'help wanted'
+  color: '008672'
+  description: 'Extra attention needed'
+
+- name: question
+  color: 'd876e3'
+  description: 'Further information requested'
+
+- name: discussion
+  color: 'cc317c'
+  description: 'Discussion needed'

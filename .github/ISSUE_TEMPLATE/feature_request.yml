@@ -39,19 +39,20 @@ body:
       required: true
 
   - type: dropdown
-    id: project-type
+    id: size
     attributes:
-      label: Project Type
-      description: What type of project is this feature for?
+      label: Estimated Size
+      description: Rough estimate of the effort required (optional)
       options:
-        - Web App
-        - Microservice
-        - CLI Tool
-        - Full-Stack Application
-        - Library/Package
-        - Other
+        - Extra Small (minutes)
+        - Small (hours)
+        - Medium (days)
+        - Large (weeks)
+        - Extra Large (months)
+        - Unknown
+      default: 5
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: alternatives

@@ -1,0 +1,77 @@
+# Auto-labeler configuration
+# Automatically adds labels to pull requests based on file changes
+
+# Technology Labels
+csharp:
+  - changed-files:
+    - any-glob-to-any-file: '**/*.cs'
+    - any-glob-to-any-file: '**/*.csproj'
+    - any-glob-to-any-file: '**/*.sln'
+
+go:
+  - changed-files:
+    - any-glob-to-any-file: '**/*.go'
+    - any-glob-to-any-file: '**/go.mod'
+    - any-glob-to-any-file: '**/go.sum'
+
+rust:
+  - changed-files:
+    - any-glob-to-any-file: '**/*.rs'
+    - any-glob-to-any-file: '**/Cargo.toml'
+    - any-glob-to-any-file: '**/Cargo.lock'
+
+typescript:
+  - changed-files:
+    - any-glob-to-any-file: '**/*.ts'
+    - any-glob-to-any-file: '**/*.tsx'
+    - any-glob-to-any-file: '**/*.js'
+    - any-glob-to-any-file: '**/*.jsx'
+
+# Architecture Labels
+frontend:
+  - changed-files:
+    - any-glob-to-any-file: '**/frontend/**'
+    - any-glob-to-any-file: '**/client/**'
+    - any-glob-to-any-file: '**/web/**'
+    - any-glob-to-any-file: '**/ui/**'
+    - any-glob-to-any-file: '**/*.html'
+    - any-glob-to-any-file: '**/*.css'
+    - any-glob-to-any-file: '**/*.scss'
+
+backend:
+  - changed-files:
+    - any-glob-to-any-file: '**/backend/**'
+    - any-glob-to-any-file: '**/server/**'
+    - any-glob-to-any-file: '**/api/**'
+
+database:
+  - changed-files:
+    - any-glob-to-any-file: '**/migrations/**'
+    - any-glob-to-any-file: '**/*.sql'
+    - any-glob-to-any-file: '**/database/**'
+    - any-glob-to-any-file: '**/db/**'
+
+devops:
+  - changed-files:
+    - any-glob-to-any-file: '**/Dockerfile*'
+    - any-glob-to-any-file: '**/.dockerignore'
+    - any-glob-to-any-file: '**/docker-compose*.yml'
+    - any-glob-to-any-file: '.github/workflows/**'
+    - any-glob-to-any-file: '**/.gitlab-ci.yml'
+    - any-glob-to-any-file: '**/k8s/**'
+    - any-glob-to-any-file: '**/kubernetes/**'
+
+# Type Labels
+documentation:
+  - changed-files:
+    - any-glob-to-any-file: '**/*.md'
+    - any-glob-to-any-file: '**/docs/**'
+    - any-glob-to-any-file: '**/documentation/**'
+    - any-glob-to-any-file: '**/*.rst'
+
+# Test files could trigger specific labels if needed
+# test:
+#   - changed-files:
+#     - any-glob-to-any-file: '**/*_test.*'
+#     - any-glob-to-any-file: '**/*.test.*'
+#     - any-glob-to-any-file: '**/tests/**'

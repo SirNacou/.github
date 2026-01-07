@@ -25,6 +25,36 @@ Located in `ISSUE_TEMPLATE/`:
 
 - **CONTRIBUTING.md** - Guidelines for contributing to projects, including setup instructions for C#, Go, Rust, and TypeScript projects
 
+### Label System
+
+- **labels.yml** - Standardized label definitions (~40 labels) organized into categories
+- **Workflows**:
+  - `sync-labels.yml` - Automatically syncs labels to all repositories when `labels.yml` changes
+  - `auto-labeler.yml` - Automatically labels pull requests based on file changes
+- **labeler.yml** - Configuration for auto-labeling PRs
+
+#### Label Categories
+
+1. **Type Labels** - bug, feature, enhancement, documentation, refactor, performance, security
+2. **Technology Labels** - csharp, go, rust, typescript, frontend, backend, database, devops
+3. **Priority Labels** - priority: critical/high/medium/low
+4. **Status Labels** - status: in-progress/blocked/needs-review/on-hold, wontfix, duplicate
+5. **Size Labels** - size: xs/small/medium/large/xl (effort estimation)
+6. **Community Labels** - good first issue, help wanted, question, discussion
+
+#### How Labels Work
+
+- **Automatic Sync**: Labels are automatically synced to all your repositories when you push changes to `labels.yml`
+- **Auto-Labeling**: Pull requests are automatically labeled based on changed files:
+  - `*.cs` files → `csharp` label
+  - `*.go` files → `go` label
+  - `*.rs` files → `rust` label
+  - `*.ts`/`*.tsx` files → `typescript` label
+  - Files in `frontend/` → `frontend` label
+  - Files in `backend/` → `backend` label
+  - `Dockerfile` or `.github/workflows/` → `devops` label
+  - `*.md` or `docs/` → `documentation` label
+
 ## How It Works
 
 1. This repository **must be public** for templates to apply to your other repositories
