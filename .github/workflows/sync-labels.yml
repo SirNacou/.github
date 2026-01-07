@@ -31,7 +31,7 @@ jobs:
       - name: Sync labels to ${{ matrix.repo }}
         uses: micnncim/action-label-syncer@v1
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.LABEL_SYNC_TOKEN }}
         with:
           manifest: labels.yml
           repository: ${{ matrix.repo }}
