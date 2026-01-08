@@ -1,157 +1,114 @@
 # GitHub Labels Configuration
 # This file defines the standard set of labels used across all repositories
 # Labels are automatically synced by the label-syncer workflow
+# Simplified and generic - works across any technology stack
 
 # ============================================
 # Category 1: Type Labels
 # ============================================
 - name: bug
-  color: 'd73a4a'
+  color: 'e53e3e'
   description: "Something isn't working"
 
 - name: feature
-  color: '0e8a16'
+  color: '38a169'
   description: 'New feature request'
 
 - name: enhancement
-  color: '0075ca'
+  color: '4299e1'
   description: 'Improvement to existing feature'
 
 - name: documentation
-  color: '0075ca'
+  color: '805ad5'
   description: 'Documentation improvements'
 
 - name: refactor
-  color: '5319e7'
+  color: 'ed8936'
   description: 'Code refactoring'
 
 - name: performance
-  color: 'fbca04'
+  color: 'ecc94b'
   description: 'Performance improvements'
 
 - name: security
-  color: 'b60205'
+  color: 'd53f8c'
   description: 'Security related issues'
 
 # ============================================
-# Category 2: Technology Labels
+# Category 2: Architecture Labels
 # ============================================
-- name: csharp
-  color: '512bd4'
-  description: 'C#/.NET related'
-
-- name: go
-  color: '00ADD8'
-  description: 'Go language'
-
-- name: rust
-  color: 'f74c00'
-  description: 'Rust language'
-
-- name: typescript
-  color: '3178c6'
-  description: 'TypeScript/JavaScript'
-
 - name: frontend
-  color: 'ff69b4'
-  description: 'Frontend related'
+  color: '667eea'
+  description: 'Frontend/UI related'
 
 - name: backend
-  color: '2ea44f'
-  description: 'Backend related'
+  color: '48bb78'
+  description: 'Backend/API related'
 
 - name: database
-  color: '8b4513'
+  color: '9f7aea'
   description: 'Database related'
 
 - name: devops
-  color: '000080'
+  color: '4c51bf'
   description: 'CI/CD, Docker, deployment'
 
 # ============================================
 # Category 3: Priority Labels
 # ============================================
-- name: 'priority: critical'
-  color: 'b60205'
-  description: 'Critical priority'
-
 - name: 'priority: high'
-  color: 'd93f0b'
+  color: 'fc8181'
   description: 'High priority'
 
 - name: 'priority: medium'
-  color: 'fbca04'
+  color: 'f6ad55'
   description: 'Medium priority'
 
 - name: 'priority: low'
-  color: 'fef2c0'
+  color: 'bee3f8'
   description: 'Low priority'
 
 # ============================================
 # Category 4: Status Labels
 # ============================================
 - name: 'status: in-progress'
-  color: 'fbca04'
+  color: 'fbd38d'
   description: 'Work in progress'
 
 - name: 'status: blocked'
-  color: 'd73a4a'
+  color: 'fc8181'
   description: 'Blocked by dependencies'
 
-- name: 'status: needs-review'
-  color: '9333ea'
-  description: 'Needs code review'
-
-- name: 'status: on-hold'
-  color: '6e7681'
-  description: 'On hold'
-
 - name: wontfix
-  color: 'ffffff'
+  color: 'e2e8f0'
   description: "Won't be fixed/implemented"
 
 - name: duplicate
-  color: 'cfd3d7'
+  color: 'cbd5e0'
   description: 'Duplicate issue'
 
 # ============================================
-# Category 5: Size/Scope Labels
-# ============================================
-- name: 'size: xs'
-  color: 'c2e0c6'
-  description: 'Extra small - minutes of work'
-
-- name: 'size: small'
-  color: '7057ff'
-  description: 'Small - hours of work'
-
-- name: 'size: medium'
-  color: '008672'
-  description: 'Medium - days of work'
-
-- name: 'size: large'
-  color: 'e99695'
-  description: 'Large - weeks of work'
-
-- name: 'size: xl'
-  color: 'b60205'
-  description: 'Extra large - months of work'
-
-# ============================================
-# Category 6: Help/Community Labels
+# Category 5: Community Labels
 # ============================================
 - name: 'good first issue'
-  color: '7057ff'
+  color: '9ae6b4'
   description: 'Good for newcomers'
 
 - name: 'help wanted'
-  color: '008672'
+  color: '68d391'
   description: 'Extra attention needed'
 
 - name: question
-  color: 'd876e3'
+  color: 'b794f4'
   description: 'Further information requested'
 
 - name: discussion
-  color: 'cc317c'
+  color: 'f687b3'
   description: 'Discussion needed'
+
+# ============================================
+# Category 6: Special Labels
+# ============================================
+- name: dependencies
+  color: '0366d6'
+  description: 'Dependency updates'

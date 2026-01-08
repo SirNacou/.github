@@ -27,7 +27,7 @@ body:
         It would be helpful if...
         Currently I have to...
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: solution
@@ -35,22 +35,6 @@ body:
       label: Proposed Solution
       description: How would you like this feature to work?
       placeholder: Describe your ideal solution in detail
-    validations:
-      required: true
-
-  - type: dropdown
-    id: size
-    attributes:
-      label: Estimated Size
-      description: Rough estimate of the effort required (optional)
-      options:
-        - Extra Small (minutes)
-        - Small (hours)
-        - Medium (days)
-        - Large (weeks)
-        - Extra Large (months)
-        - Unknown
-      default: 5
     validations:
       required: false
 

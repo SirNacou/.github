@@ -1,32 +1,6 @@
 # Auto-labeler configuration
 # Automatically adds labels to pull requests based on file changes
 
-# Technology Labels
-csharp:
-  - changed-files:
-    - any-glob-to-any-file: '**/*.cs'
-    - any-glob-to-any-file: '**/*.csproj'
-    - any-glob-to-any-file: '**/*.sln'
-
-go:
-  - changed-files:
-    - any-glob-to-any-file: '**/*.go'
-    - any-glob-to-any-file: '**/go.mod'
-    - any-glob-to-any-file: '**/go.sum'
-
-rust:
-  - changed-files:
-    - any-glob-to-any-file: '**/*.rs'
-    - any-glob-to-any-file: '**/Cargo.toml'
-    - any-glob-to-any-file: '**/Cargo.lock'
-
-typescript:
-  - changed-files:
-    - any-glob-to-any-file: '**/*.ts'
-    - any-glob-to-any-file: '**/*.tsx'
-    - any-glob-to-any-file: '**/*.js'
-    - any-glob-to-any-file: '**/*.jsx'
-
 # Architecture Labels
 frontend:
   - changed-files:
@@ -69,9 +43,24 @@ documentation:
     - any-glob-to-any-file: '**/documentation/**'
     - any-glob-to-any-file: '**/*.rst'
 
-# Test files could trigger specific labels if needed
-# test:
-#   - changed-files:
-#     - any-glob-to-any-file: '**/*_test.*'
-#     - any-glob-to-any-file: '**/*.test.*'
-#     - any-glob-to-any-file: '**/tests/**'
+# Dependency Updates
+dependencies:
+  - changed-files:
+    - any-glob-to-any-file: '**/package.json'
+    - any-glob-to-any-file: '**/package-lock.json'
+    - any-glob-to-any-file: '**/yarn.lock'
+    - any-glob-to-any-file: '**/pnpm-lock.yaml'
+    - any-glob-to-any-file: '**/Gemfile'
+    - any-glob-to-any-file: '**/Gemfile.lock'
+    - any-glob-to-any-file: '**/requirements.txt'
+    - any-glob-to-any-file: '**/Pipfile'
+    - any-glob-to-any-file: '**/Pipfile.lock'
+    - any-glob-to-any-file: '**/poetry.lock'
+    - any-glob-to-any-file: '**/go.mod'
+    - any-glob-to-any-file: '**/go.sum'
+    - any-glob-to-any-file: '**/Cargo.toml'
+    - any-glob-to-any-file: '**/Cargo.lock'
+    - any-glob-to-any-file: '**/*.csproj'
+    - any-glob-to-any-file: '**/packages.config'
+    - any-glob-to-any-file: '**/composer.json'
+    - any-glob-to-any-file: '**/composer.lock'
